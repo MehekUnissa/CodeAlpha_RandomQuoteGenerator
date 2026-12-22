@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="description" content="Quietly — A thoughtfully designed space for daily inspiration, reflection and meaningful words.">
+
+    <meta name="theme-color" content="#f7f4ef">
+
+    <title>Quietly — A Moment of Inspiration</title>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+    <!-- Stylesheet -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <main class="page-wrapper">
+
+        <!-- Navigation -->
+        <header class="navbar">
+
+            <a href="#" class="brand" aria-label="Quietly home">
+                quietly<span>.</span>
+            </a>
+
+            <div class="nav-caption">
+                WORDS TO LIVE BY
+            </div>
+
+            <div class="edition">
+                <span class="edition-dot"></span>
+                DAILY EDITION
+            </div>
+
+        </header>
+
+
+        <!-- Main Content -->
+        <section class="hero">
+
+            <div class="hero-heading">
+
+                <span class="section-label">
+                    <span class="label-line"></span>
+                    A LITTLE SPACE FOR YOURSELF
+                </span>
+
+                <h1>
+                    Find a moment.<br>
+                    <span>Find your meaning.</span>
+                </h1>
+
+                <p class="hero-description">
+                    Thoughtful words for wherever life finds you.
+                    Take a breath, slow down, and discover something meaningful.
+                </p>
+
+            </div>
+
+
+            <!-- Quote Display -->
+            <article class="quote-panel" aria-label="Daily inspirational quote">
+
+                <div class="panel-top">
+
+                    <span class="panel-label">
+                        TODAY'S PERSPECTIVE
+                    </span>
+
+                    <span class="quote-index" id="quoteIndex">
+                        01 / 10
+                    </span>
+
+                </div>
+
+
+                <div class="quote-body">
+
+                    <span class="opening-mark" aria-hidden="true">
+                        “
+                    </span>
+
+                    <blockquote id="quoteText" aria-live="polite">
+                        Your journey begins with a single step.
+                    </blockquote>
+
+                    <div class="author-wrapper">
+
+                        <span class="author-line"></span>
+
+                        <cite id="quoteAuthor">
+                            Unknown Author
+                        </cite>
+
+                    </div>
+
+                </div>
+
+
+                <div class="panel-bottom">
+
+    <button type="button" class="copy-button" id="copyButton">
+        <span class="copy-icon">↗</span>
+        <span id="copyLabel">COPY QUOTE</span>
+    </button>
+
+    <button
+        type="button"
+        class="favorite-button"
+        id="favoriteButton"
+        aria-label="Add quote to favourites"
+        aria-pressed="false"
+    >
+        <span id="favoriteIcon">♡</span>
+        <span id="favoriteLabel">SAVE</span>
+    </button>
+
+    <button type="button" class="next-button" id="newQuoteButton">
+        <span>Another thought</span>
+        <span class="button-arrow">↗</span>
+    </button>
+
+</div>
+<!-- FAVOURITES SECTION -->
+
+<section class="favorites-section" id="favoritesSection">
+
+    <div class="favorites-heading">
+        <div>
+            <span class="section-label">
+                <span class="label-line"></span>
+                YOUR PERSONAL COLLECTION
+            </span>
+
+            <h2>Words worth <span>keeping.</span></h2>
+        </div>
+
+        <span class="favorites-count" id="favoritesCount">
+            0 SAVED
+        </span>
+    </div>
+
+    <div class="favorites-list" id="favoritesList">
+
+        <div class="empty-favorites" id="emptyFavorites">
+            <span class="empty-heart">♡</span>
+            <p>Your favourite thoughts will appear here.</p>
+        </div>
+
+    </div>
+
+</section>
+            </article>
+
+
+            <!-- Supporting Text -->
+            <div class="reflection-note">
+
+                <span class="reflection-symbol">✳</span>
+
+                <p>
+                    A gentle reminder that every day is a new beginning.
+                </p>
+
+            </div>
+
+        </section>
+
+
+        <!-- Footer -->
+        <footer class="footer">
+
+            <span>MADE FOR THE MOMENTS THAT MATTER.</span>
+
+            <span>QUIETLY. © 2026</span>
+
+        </footer>
+
+    </main>
+
+
+    <!-- JavaScript -->
+    <script src="script.js"></script>
+
+</body>
+
+</html>
